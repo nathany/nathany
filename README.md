@@ -4,8 +4,6 @@ A self-taught developer from 🇨🇦 Canada and ✍️ author of [Get Programmi
 
 My web development career spans 28 years across a number of industries, including ecommerce, online dating, online exams, and fintech. Over the years, I worked predominately with ⚡ ColdFusion, SQL, 💎 Ruby on Rails, and 🧪 Elixir.
 
-I'm currently learning 🦀 Rust and 🌋 Vulkan and writing about it on my blog.
-
 ✍️ [nathany.com](https://nathany.com)
 
 🩷 [github.com/sponsors/nathany](https://github.com/sponsors/nathany)
