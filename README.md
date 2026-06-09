@@ -6,8 +6,6 @@ My web development career spans 28 years across a number of industries, includin
 
 ✍️ [nathany.com](https://nathany.com)
 
-🩷 [github.com/sponsors/nathany](https://github.com/sponsors/nathany)
-
 <!--
 **nathany/nathany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
