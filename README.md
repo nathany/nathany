@@ -2,9 +2,11 @@ Hi, I'm Nathan 👋
 
 A self-taught developer from 🇨🇦 Canada and ✍️ author of [Get Programming with Go](https://bit.ly/getprogrammingwithgo) (Manning, 2018).
 
-My web development career spanned 28 years across a number of industries, including ecommerce, online dating, online exams, and fintech. Over the years, I worked predominately with ⚡ ColdFusion, 🐘 SQL, 💎 Ruby on Rails, and 🧪 Elixir.
+My web development career spanned 28 years across a number of industries, including e-commerce, online dating, online exams, and fintech. I worked predominately with ⚡ ColdFusion, 🐘 SQL, 💎 Ruby on Rails, and 🧪 Elixir.
 
-### As of mid-2025, I am retired and *NOT* looking for employment or collaboration opportunities.
+I'm currently learning 🍵 Jai, 🪟 Windows and 🧊 graphics programming while pursuing other hobbies.
+
+### As of mid-2025, I am retired and _NOT_ looking for employment or collaboration opportunities.
 
 ✍️ [nathany.com](https://nathany.com)
 
