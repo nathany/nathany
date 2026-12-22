@@ -4,8 +4,6 @@ A self-taught developer from 🇨🇦 Canada and ✍️ author of [Get Programmi
 
 My web development career spanned 28 years across a number of industries, including e-commerce, online dating, online exams, and fintech. I worked predominately with ⚡ ColdFusion, 🐘 SQL, 💎 Ruby on Rails, and 🧪 Elixir.
 
-I'm currently learning 🍵 Jai while pursuing other hobbies.
-
 ### As of mid-2025, I am retired and _NOT_ looking for employment or collaboration opportunities.
 
 ✍️ [nathany.com](https://nathany.com)
